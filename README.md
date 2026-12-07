@@ -9,7 +9,7 @@
 
 ## Ubaydullo Xoshimjonov
 
-**Economist · Applied Econometrics · Business Analytics**
+**Economist · Applied Econometrics · Business Analytics**<br>
 Department of World Economy, Tashkent State University of Economics (TSUE), Uzbekistan
 
 I am an economics researcher working on applied econometrics and data analytics. My research uses panel data methods to study energy and environmental sustainability, the digital economy, and economic security in transition and developing economies, with a particular focus on Central Asia.
@@ -27,16 +27,16 @@ I care about careful identification, transparent diagnostics and reproducible wo
 
 ### Selected research
 
-**Green Transformation in Transition Economies: Panel ARDL Evidence from Post-Soviet States**
-Long-run and short-run links between economic growth, energy consumption and CO₂ emissions.
+**Green Transformation in Transition Economies: Panel ARDL Evidence from Post-Soviet States**<br>
+Long-run and short-run links between economic growth, energy consumption and CO₂ emissions.<br>
 *8 post-Soviet economies · 2003–2024 · N = 176 · Pooled Mean Group ARDL · Stata*
 
-**Does Economic Development Increase Cyber Vulnerabilities?**
-How income growth, internet penetration and ICT infrastructure relate to national cybersecurity exposure.
+**Does Economic Development Increase Cyber Vulnerabilities?**<br>
+How income growth, internet penetration and ICT infrastructure relate to national cybersecurity exposure.<br>
 *8 countries · 2010–2024 · N = 120 · panel econometrics · Stata 17*
 
-**Can Digitalization Overcome Geographic Trade Barriers?** *(work in progress)*
-Whether digital infrastructure reduces the trade-cost penalty faced by landlocked developing countries.
+**Can Digitalization Overcome Geographic Trade Barriers?** *(work in progress)*<br>
+Whether digital infrastructure reduces the trade-cost penalty faced by landlocked developing countries.<br>
 *Panel data · causal inference*
 
 ### Methods and tools
