@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://orcid.org/0009-0001-1876-8291"><img src="https://img.shields.io/badge/ORCID-0009--0001--1876--8291-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"></a>
   <a href="mailto:u.xoshimjonov@tsue.uz"><img src="https://img.shields.io/badge/Email-u.xoshimjonov%40tsue.uz-0a66c2?style=flat-square" alt="Email"></a>
+  <a href="mailto:Ubaydulloxoshimjonov@gmail.com"><img src="https://img.shields.io/badge/Email-Ubaydulloxoshimjonov%40gmail.com-0a66c2?style=flat-square" alt="Personal email"></a>
 </p>
 
 ## Ubaydullo Xoshimjonov
